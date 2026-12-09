@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "He is too busy with his phone to brush me, so my soft fur is turning into a desert cactus."
+ENTRY = "He cancelled our evening cuddle for a quick call that lasted three hours, then wondered why I slept on his clean laundry."
 
 def main():
     line = ENTRY.strip()
